@@ -20,7 +20,7 @@ import matplotlib.pyplot as plt
 
 #Cargamos el modelo
 import pickle
-filename = '/content/modelo-reg_3.pkl'
+filename = 'modelo-reg_3.pkl'
 modelo, min_max_scaler, variables = pickle.load(open(filename, 'rb'))
 
 #Cargamos los datos futuros
